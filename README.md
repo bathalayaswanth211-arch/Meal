@@ -80,7 +80,7 @@ No installation or additional dependencies are required.
 
 **TheMealDB API**
 
-Website: https://www.themealdb.com/api.php
+Website: https://page-leap-click.lovable.app/
 
 ## 📈 Future Improvements
 
