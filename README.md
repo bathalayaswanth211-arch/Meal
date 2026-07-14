@@ -80,7 +80,7 @@ No installation or additional dependencies are required.
 
 **TheMealDB API**
 
-Website: https://page-leap-click.lovable.app/
+Website:  https://bathalayaswanth211-arch.github.io/Meal-Finder/
 
 ## 📈 Future Improvements
 
